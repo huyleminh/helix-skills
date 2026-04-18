@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "example-brainstorming",
+      "description": "Turn ideas into fully formed designs through collaborative dialogue",
+      "version": "1.0.0",
+      "tags": ["planning", "design", "ideation"],
+      "agents": ["claude-code", "cursor", "gpt", "universal"],
+      "complexity": "prompt-with-code",
+      "path": "skills/example-brainstorming"
+    }
+  ]
+}
